@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 392" width="580" height="392" role="img" aria-label="Terminal session: Claude introduces Vazgen Vardevanyan, TypeScript &amp; AI engineer. Engineering strategy first. AI agents for the execution. Core: TypeScript, JavaScript, Node.js. Agents: Claude API, Claude Agent SDK, Claude Code. Contact: vazgen7788.github.io">
+<title>Terminal session: Claude introduces Vazgen Vardevanyan, TypeScript &amp; AI engineer. Engineering strategy first. AI agents for the execution. Core: TypeScript, JavaScript, Node.js. Agents: Claude API, Claude Agent SDK, Claude Code. Contact: vazgen7788.github.io</title>
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}</style>
+<defs></defs>
+<rect x="1" y="1" width="578" height="390" rx="12" fill="#0f1419" stroke="#30363d"/>
+<path d="M1 13a12 12 0 0 1 12-12h554a12 12 0 0 1 12 12v23H1z" fill="#1a2129"/>
+<circle cx="24" cy="19" r="6" fill="#ff5f57"/><circle cx="44" cy="19" r="6" fill="#febc2e"/><circle cx="64" cy="19" r="6" fill="#28c840"/>
+<text x="290" y="24" text-anchor="middle" fill="#8b949e" style="font-size:12px">vazgen@agent — ~/github</text>
+<text x="24" y="70" textLength="67.2" lengthAdjust="spacing"><tspan fill="#7ee2b8">$ </tspan><tspan fill="#e6edf3">claude</tspan></text>
+<text x="24" y="94" textLength="201.6" lengthAdjust="spacing"><tspan fill="#d2a8ff">&gt; </tspan><tspan fill="#e6edf3">tell them about vazgen</tspan></text>
+<text x="24" y="118" textLength="210.0" lengthAdjust="spacing"><tspan fill="#7ee2b8">● </tspan><tspan fill="#79c0ff">Read</tspan><tspan fill="#e6edf3">(vazgen/profile.md)</tspan></text>
+<text x="24" y="142" textLength="260.4" lengthAdjust="spacing"><tspan fill="#8b949e">  ⎿ </tspan><tspan fill="#8b949e">11 years of web · 0 regrets</tspan></text>
+<text x="24" y="166" textLength="352.8" lengthAdjust="spacing"><tspan fill="#7ee2b8">● </tspan><tspan fill="#79c0ff">Search</tspan><tspan fill="#e6edf3">(pattern: "typescript|agents|mcp")</tspan></text>
+<text x="24" y="190" textLength="243.6" lengthAdjust="spacing"><tspan fill="#8b949e">  ⎿ </tspan><tspan fill="#8b949e">Found a lot. Summarizing…</tspan></text>
+<text x="24" y="214" textLength="378.0" lengthAdjust="spacing"><tspan fill="#e6edf3">Vazgen Vardevanyan</tspan><tspan fill="#e6edf3">: TypeScript &amp; AI engineer.</tspan></text>
+<text x="24" y="238" textLength="470.4" lengthAdjust="spacing"><tspan fill="#e6edf3">Engineering strategy first. AI agents for the execution.</tspan></text>
+<text x="24" y="262" textLength="361.2" lengthAdjust="spacing"><tspan fill="#f2cc60">  core    </tspan><tspan fill="#e6edf3">TypeScript · JavaScript · Node.js</tspan></text>
+<text x="24" y="286" textLength="445.2" lengthAdjust="spacing"><tspan fill="#f2cc60">  agents  </tspan><tspan fill="#e6edf3">Claude API · Claude Agent SDK · Claude Code</tspan></text>
+<text x="24" y="310" textLength="84.0" lengthAdjust="spacing"><tspan fill="#d2a8ff">&gt; </tspan><tspan fill="#e6edf3">/contact</tspan></text>
+<text x="24" y="334" textLength="428.4" lengthAdjust="spacing"><tspan fill="#7ee2b8">  → </tspan><tspan fill="#79c0ff">vazgen7788.github.io</tspan><tspan fill="#8b949e">  (email · telegram inside)</tspan></text>
+<text x="24" y="358" fill="#d2a8ff">&gt; </text>
+<rect x="40.8" y="344" width="9" height="17" fill="#7ee2b8"></rect>
+</svg>
